@@ -8,7 +8,7 @@ class KingstonPowerflowCard extends HTMLElement {
   static getStubConfig() {
     return {
       title: "Kingston Power Flow",
-      image: "/local/kingston-3d-v3.jpg",
+      image: "/local/kingston-3d-v7.jpg",
       solar_entity: "sensor.envoy_482523011874_current_power_production",
       home_entity: "sensor.envoy_482523011874_current_power_consumption",
       grid_entity: "sensor.envoy_482523011874_current_net_power_consumption",

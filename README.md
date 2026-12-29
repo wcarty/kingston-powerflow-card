@@ -14,14 +14,14 @@ A custom Home Assistant Lovelace card (`custom:kingston-powerflow-card`) featuri
 
 ## Installation
 
-1. Copy `kingston-powerflow-card.js` and `kingston-3d-v5.jpg` into your Home Assistant `/config/www/` directory.
+1. Copy `kingston-powerflow-card.js` and `kingston-3d-v7.jpg` into your Home Assistant `/config/www/` directory.
 2. Add `/local/kingston-powerflow-card.js?v=1` as a **JavaScript Module** under **Settings → Dashboards → Resources**.
 3. Add the card to your dashboard:
 
 ```yaml
 type: custom:kingston-powerflow-card
 title: Kingston Energy Monitor
-image: /local/kingston-3d-v5.jpg
+image: /local/kingston-3d-v7.jpg
 solar_entity: sensor.envoy_482523011874_current_power_production
 home_entity: sensor.envoy_482523011874_current_power_consumption
 grid_entity: sensor.envoy_482523011874_current_net_power_consumption
